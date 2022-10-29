@@ -8,5 +8,7 @@ img
 Maar ik heb laatste minuut een ander design gemaakt om dat het er toch niet zo mooi uit zag dan ik had gedacht. Ik heb inspiratie genomen van een van mijn favorite albums. [Tyler The creator's Call me if you get lost](https://open.spotify.com/album/45ba6QAtNrdv6Ke4MFOKk9?si=4gcZau20SnGrzoPWTYS0Xw) is een album wat gaat over zelfreflectie en liefde, maar het is gebaseerd op een vakantie in Genève, Zwitserland en de vrijheid rondom reizen(De vrijheid die een paspoort kan bieden.) Omdat het ook gedeeltelijk gaat over reizen heeft hij een id als album cover gebruikt, die fans ook kunnen maken in een [ID generator](https://callmeifyougetlost.com/generator/). Ik heb dit helaas niet uitgetekend maar het staat wel live atm.
 # Bouwen
 # Integreren
+Het live zetten van mijn profile card heb ik gedaan met vercel. Vercel Inc is een Amerikaans cloudplatform als dienstverlenend bedrijf. Het bedrijf onderhoudt het webontwikkelingsframework Next.js. Maar het heeft ook hosting mogelijkheden. Het online zetten was heel makkelijk omdat het geintergeerd is met github. Dus ik hoefde alleen in te loggen met git en mijn repo te kiezen.
 # Testen
 Na 6 weken ben ik erachter gekomen dat er iets mis gaat met het hosten van mijn website. Ik moet dit nog fixen.
+(ik had de verkeerde link gezet, dit is nu gefixt)
